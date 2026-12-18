@@ -2,15 +2,15 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>실속 생활 노트</title>
-    <link>https://momo-1-momo.github.io/</link>
+    <link>https://momo-1-momo.github.io/momo/</link>
     <description>직접 써보고 따져본 생활 금융·카드 혜택과 일상을 편하게 만드는 AI 활용법을 차곡차곡 기록합니다. 복잡한 조건은 쉽게 풀고, 실제로 도움 되는 정보만 깔끔하게 나눌게요.</description>
     <language>ko</language>
     <lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0900</lastBuildDate>
-    <atom:link href="https://momo-1-momo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://momo-1-momo.github.io/momo/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>[AI 비서 추천] 피클(Pickle) 앱 솔직 장단점과 활용법 총정리 (+초대 링크)</title>
-      <link>https://momo-1-momo.github.io/posts/pickle-ai-review.html</link>
-      <guid isPermaLink="true">https://momo-1-momo.github.io/posts/pickle-ai-review.html</guid>
+      <link>https://momo-1-momo.github.io/momo/posts/pickle-ai-review.html</link>
+      <guid isPermaLink="true">https://momo-1-momo.github.io/momo/posts/pickle-ai-review.html</guid>
       <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
       <category>AI 비서</category>
       <description>AI 비서 앱 피클(Pickle)을 직접 써보며 느낀 장점과 아쉬운 점, 추천 활용법, 그리고 초대 링크로 가입할 때 받을 수 있는 전체 초기화 티켓 혜택까지 솔직하게 정리했습니다.</description>
