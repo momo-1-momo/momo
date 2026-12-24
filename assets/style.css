@@ -417,3 +417,115 @@ main { padding: 28px 0 56px; }
   html { scroll-behavior: auto; }
   .post-card, .btn-invite, .read-more::after { transition: none; }
 }
+
+/* 비교 표 */
+.table-wrap {
+  overflow-x: auto;
+  margin: 0 0 20px;
+  -webkit-overflow-scrolling: touch;
+}
+.info-table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+.info-table caption {
+  caption-side: top;
+  text-align: left;
+  font-size: 0.84rem;
+  color: var(--muted);
+  padding: 0 0 8px;
+}
+.info-table th, .info-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  vertical-align: top;
+}
+.info-table thead th {
+  background: var(--green-soft);
+  color: var(--green);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.info-table tbody th {
+  background: #fbf8ee;
+  color: var(--ink);
+  font-weight: 700;
+}
+.info-table tbody tr:last-child th,
+.info-table tbody tr:last-child td { border-bottom: 0; }
+.info-table td strong { color: var(--green); }
+
+/* 본문 사진 */
+.article-figure { margin: 18px 0 24px; }
+.article-figure img {
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: #f6f1e4;
+}
+.article-figure figcaption {
+  margin-top: 8px;
+  font-size: 0.84rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* 안내 문구 */
+.article-body p.note {
+  font-size: 0.88rem;
+  color: var(--muted);
+  background: #fbfaf5;
+  border: 1px dashed var(--border);
+  border-radius: 12px;
+  padding: 12px 14px;
+}
+
+/* 카테고리 필터 */
+.category-filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 16px;
+}
+.filter-btn {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+.filter-btn:hover { color: var(--green); border-color: #cddccf; }
+.filter-btn.is-active {
+  background: var(--green);
+  border-color: var(--green);
+  color: #fff;
+}
+.filter-btn:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.post-list li.is-hidden { display: none; }
+.category-empty {
+  display: none;
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+.category-empty.is-visible { display: block; }
+
+@media (max-width: 560px) {
+  .info-table { font-size: 0.86rem; min-width: 480px; }
+  .info-table th, .info-table td { padding: 8px 9px; }
+  .filter-btn { padding: 7px 13px; font-size: 0.86rem; }
+}
