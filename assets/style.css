@@ -397,6 +397,15 @@ main { padding: 28px 0 56px; }
 }
 .site-footer p { margin: 4px 0; }
 .site-footer a { color: var(--muted); }
+.site-footer .footer-nav {
+  margin-top: 12px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+}
+.site-footer .footer-nav a { text-decoration: none; font-weight: 600; }
+.site-footer .footer-nav a:hover { color: var(--green); text-decoration: underline; }
 
 /* 모바일 */
 @media (max-width: 560px) {
