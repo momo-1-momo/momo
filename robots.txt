@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://momo-1-momo.github.io/momo/sitemap.xml
+Sitemap: https://momo-1-momo.github.io/sitemap.xml

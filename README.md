@@ -1,11 +1,6 @@
-# 실속 생활 노트
+# 실속 생활 노트 (이전 안내)
 
-직접 써보고 따져본 생활 금융·카드 혜택과 일상을 편하게 만드는 AI 활용법을 기록하는 정적 웹 블로그입니다.
+이 블로그는 루트 주소 **https://momo-1-momo.github.io/** 로 이전했습니다.
+새 저장소: https://github.com/momo-1-momo/momo-1-momo.github.io
 
-- 사이트: https://momo-1-momo.github.io/momo/
-- 구성: 순수 HTML/CSS (외부 의존성 없음), GitHub Pages (`main` 브랜치 루트)
-- 주요 파일
-  - `index.html` – 블로그 프로필과 최신 글 목록
-  - `posts/pickle-ai-review.html` – 피클(Pickle) 앱 장단점·활용법·초대 링크 글
-  - `assets/style.css`, `assets/blog-profile.png`
-  - `robots.txt`, `sitemap.xml`, `feed.xml`
+이 저장소의 모든 페이지는 새 주소로 바로 이동하는 안내 페이지(meta refresh + canonical + JS redirect)만 남겨 두었습니다.
